@@ -56,7 +56,7 @@ Run all PHP, Composer and console commands in the `app` container. Translate the
 ```shell
 composer code-quality          # all of the below: Rector, PHP-CS-Fixer, PHPStan, PHPUnit
 composer test                  # dump-autoload (strict PSR) + PHPUnit, no coverage
-bin/phpunit --filter TestName  # one test
+composer test -- --filter Name # one test; arguments after -- go to PHPUnit
 composer lint                  # PHP-CS-Fixer, fixes in place
 composer lint:dry-run
 composer phpstan               # level 8
