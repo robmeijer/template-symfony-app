@@ -19,7 +19,8 @@ The structure of this template is as follows:
 - `.dockerignore` - The file ignores everything by default, with a list of files and directories accessible to Docker.
 - `.env.dist` - Environment variables used by Docker Compose, which can be overridden.
 - `.gitignore` - The git ignore file.
-- `CLAUDE.md` - This file provides guidance to Claude Code when working with code in this repository.
+- `AGENTS.md` - Guidance for coding agents on how this project runs. Symfony conventions are in `app/AGENTS.md`.
+- `CLAUDE.md` - Imports `AGENTS.md` for Claude Code.
 - `compose.override.yaml` - The Docker Compose file with configuration and overrides for local development.
 - `compose.remote.yaml` - The Docker Compose file used to build the production-ready app Docker image.
 - `compose.yaml` - The Docker Compose file used by default. Can be combined with other Compose files.
